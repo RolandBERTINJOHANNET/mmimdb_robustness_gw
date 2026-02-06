@@ -1,0 +1,49 @@
+# data and artifacts
+/data/
+/embeddings/
+/checkpoints/
+/logs/
+/results/
+/plots/
+/wandb/
+/runs/
+*.pt
+*.ckpt
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.csv
+*.jsonl
+*.log
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.bin
+*.onnx
+*.ckpt.*
+
+# python
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.dll
+*.egg-info/
+.eggs/
+
+# env
+.env
+.venv
+/.mypy_cache/
+/.pytest_cache/
+/.coverage
+/.hypothesis/
+/.ruff_cache/
+
+# editors
+.vscode/
+.idea/
+.DS_Store

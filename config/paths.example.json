@@ -1,0 +1,8 @@
+{
+  "data_dir": "./data/mmimdb",
+  "corrupted_data_dir": "./data/mmimdb_corrupted",
+  "embeddings_dir": "./embeddings/corrupted_embeddings",
+  "checkpoints_dir": "./checkpoints/gw",
+  "logs_dir": "./logs",
+  "results_dir": "./results"
+}

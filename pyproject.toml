@@ -1,0 +1,43 @@
+[tool.poetry]
+name = "mmimdb-robust-gw"
+version = "0.1.0"
+description = "Global Workspace + attention robustness experiments on MM-IMDb (DINOv2 + BGE)"
+authors = ["VanRullen Lab <contact@example.com>"]
+license = "MIT"
+readme = "README.md"
+packages = [
+  { include = "scripts" },
+  { include = "l3o" }
+]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.12"
+torch = "2.6.0"
+torchvision = "0.21.0"
+lightning = "2.5.0.post0"
+numpy = "1.26.4"
+pandas = "2.2.3"
+scikit-learn = "1.8.0"
+pillow = "11.1.0"
+matplotlib = "3.9.2"
+transformers = "4.57.3"
+sentence-transformers = "5.2.0"
+sentencepiece = "0.2.1"
+huggingface-hub = "0.36.0"
+tqdm = "4.66.5"
+wandb = "0.17.9"
+einops = "0.8.0"
+wand = "0.6.10"
+imageio = "2.37.2"
+# shimmer (GW core) — use local path to avoid git fetch; pinned in this checkout.
+shimmer = { path = "../shimmer", develop = false }
+# MM_Robustness corruption suite — vendored under vendor/MM_Robustness.
+mm-robustness = { path = "vendor/MM_Robustness", develop = false }
+
+[tool.poetry.group.dev.dependencies]
+black = "24.10.0"
+ruff = "0.6.9"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"
