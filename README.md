@@ -1,12 +1,3 @@
-# MMIMDb_robust_gw
-
-Reproducible release of the Global Workspace + learned attention robustness experiments on MM-IMDb (DINOv2 + BGE backbones), including GMU, DynMM, and L3O runs.
-
-- License: MIT
-- Python: 3.11.x
-- Env: Poetry (in-project venv). `poetry install` fetches shimmer (git) and uses vendored MM_Robustness.
-- Data: User provides MM-IMDb under `./data/mmimdb` (we do not ship the dataset).
-
 ## Quickstart
 ```bash
 # from repo root
@@ -25,10 +16,3 @@ poetry run python scripts/orchestrate_l3o.py --ckpt ./checkpoints/gw/<best>.ckpt
 - Checkpoints: `./checkpoints/gw`
 - Logs: `./logs`
 - Results: `./results`
-
-## Notes
-- shimmer is pulled from git (pinned commit) at install time; internet required for that fetch.
-- MM_Robustness is vendored under `vendor/MM_Robustness` (LICENSE/NOTICE included); no network needed for it.
-- CUDA: Poetry will pick the matching torch/torchvision wheel; ensure you have a CUDA-capable setup for training speed.
-
-See `docs/WORKFLOW.md` for detailed steps and `docs/TROUBLESHOOTING.md` for common issues.
